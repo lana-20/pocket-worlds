@@ -1,7 +1,7 @@
 import fs from 'fs';import path from 'path';import {createCanvas} from '@napi-rs/canvas';
 const dir=import.meta.dirname,A=path.join(dir,'../assets');
 const S=[['1-long-drop',8.7,2.75,[330,300,720]],['2-answer',8.7,.5,[250,640,660]],['3-halfway',5.5,1,[190,250,700]],['4-fair-trade',8.6,3.3,[90,900,440]],['5-night-shift',8.6,.75,[520,560,560]],['6-loose-thread',8.6,8.6,[220,720,660]],['7-night-light',8.7,2.75,[400,470,500]],['8-downhill',8.6,3.2,[300,660,560]],['9-neural-love',8.7,8.7,[140,640,800]],['10-big-softie',8.7,6.4,[210,390,780]]];
-const load=n=>{const src=['lib.js',`scenes/${n}.js`].map(f=>fs.readFileSync(path.join(dir,f),'utf8')).join('\n'),document={getElementById:()=>createCanvas(1,1),createElement:()=>createCanvas(1,1)};return new Function('document','window',src+'\nreturn{cv,seek:window.seek}')(document,{})};
+const load=n=>{const src=[...fs.readFileSync(path.join(dir,`${n}.html`),'utf8').matchAll(/src="([^"]+)"/g)].map(m=>m[1]).map(f=>fs.readFileSync(path.join(dir,f),'utf8')).join('\n'),document={getElementById:()=>createCanvas(1,1),createElement:()=>createCanvas(1,1)};return new Function('document','window',src+'\nreturn{cv,seek:window.seek}')(document,{})};
 const posters=[];
 for(const [n,tp,ts,[X,Y,s]] of S){
   const {cv,seek}=load(n);seek(tp);
