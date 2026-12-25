@@ -2,7 +2,7 @@
 
 **Ten nine-second sci-fi shorts about tiny heroes in very big places.**
 
-Every frame is drawn in code and every sound is synthesized. There are no samples, stock clips or camera footage.
+Polished, professional motion design, made with Claude. Every frame is drawn in code and every sound is synthesized. There are no samples, stock clips or camera footage.
 
 **[Watch them on the live page](https://lana-20.github.io/pocket-worlds/)**, also at [daisyladybug.com/pocket-worlds](https://www.daisyladybug.com/pocket-worlds/).
 
@@ -22,6 +22,19 @@ Every frame is drawn in code and every sound is synthesized. There are no sample
 | [Downhill](videos/8-downhill.mp4) | A small traveler wants the lowest point in the land. The first dip feels like the end of the road, but it’s only a dip. | Glossy layers, cut paper and fire opal |
 | [Neural love](videos/9-neural-love.mp4) | One mind keeps sending sparks to another. Two fall short. The third one gets an answer. | Glowing silicone |
 | [Big softie](videos/10-big-softie.mp4) | A small girl climbs a very large cat with a flower to deliver. The cat never wakes up, but it does say thank you. | Fur and soft pastels |
+
+## The motion design
+
+Lana directs and Claude draws. Each short goes through the same steps:
+
+1. **Brief.** One paragraph sets the story, look, rhythm and colors.
+2. **Beats.** The action is timed to the tenth of a second. A `WARP` list speeds up or slows down story time.
+3. **Movement.** Easing curves give each move weight, with overshoot where something should snap.
+4. **Light.** Key light, soft shadow, clear coat and metal are shaded in code.
+5. **Review.** Claude studies a contact sheet of stills, Lana gives notes, and the scene is revised.
+6. **Sound.** Music and effects are synthesized to match the beats, then leveled to about -14 LUFS.
+
+The result is 270 frames per short, at 1080x1920 and 30 fps.
 
 ## See the page
 
