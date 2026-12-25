@@ -1,0 +1,107 @@
+1
+00:00:00,250 --> 00:00:01,730
+Nobody filmed these.
+
+2
+00:00:01,730 --> 00:00:03,494
+We drew them in code, with Claude.
+
+3
+00:00:03,683 --> 00:00:04,983
+This is Pocket worlds:
+
+4
+00:00:04,983 --> 00:00:07,613
+ten sci-fi shorts, nine seconds each.
+
+5
+00:00:07,883 --> 00:00:09,903
+Each one starts as an idea.
+
+6
+00:00:09,903 --> 00:00:11,463
+A tiny courier jumps into
+
+7
+00:00:11,463 --> 00:00:13,275
+a city built inside a well.
+
+8
+00:00:13,745 --> 00:00:15,725
+Claude writes that as a scene.
+
+9
+00:00:15,725 --> 00:00:17,325
+Give the code a moment in time,
+
+10
+00:00:17,325 --> 00:00:19,288
+and it paints that exact frame.
+
+11
+00:00:19,658 --> 00:00:21,638
+Then Claude looks at its own stills,
+
+12
+00:00:21,638 --> 00:00:23,735
+finds what’s weak, and tries again.
+
+13
+00:00:24,205 --> 00:00:25,405
+Flat becomes deep.
+
+14
+00:00:25,405 --> 00:00:26,901
+Plain becomes glowing.
+
+15
+00:00:27,621 --> 00:00:29,463
+The sound is made in code, too.
+
+16
+00:00:30,783 --> 00:00:32,638
+But does the page actually work?
+
+17
+00:00:33,008 --> 00:00:35,519
+Vibium finds out, in a real browser.
+
+18
+00:00:35,715 --> 00:00:37,615
+It throws the stickers.
+
+19
+00:00:39,795 --> 00:00:40,695
+It taps them.
+
+20
+00:00:40,695 --> 00:00:42,598
+It presses every jump button.
+
+21
+00:00:43,368 --> 00:00:44,868
+It checks the phone layout,
+
+22
+00:00:44,868 --> 00:00:45,928
+and that the text is readable
+
+23
+00:00:45,928 --> 00:00:47,559
+in light and dark.
+
+24
+00:00:47,929 --> 00:00:49,250
+All checks passed.
+
+25
+00:00:50,170 --> 00:00:51,410
+Ten tiny worlds.
+
+26
+00:00:51,410 --> 00:00:52,740
+Come and throw a few.
+
+27
+00:00:52,910 --> 00:00:58,933
+daisyladybug.com/pocket-worlds

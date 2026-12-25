@@ -8,6 +8,8 @@ Every frame is drawn in code and every sound is synthesized. There are no sample
 
 [![Posters for the ten shorts](assets/og.jpg)](https://lana-20.github.io/pocket-worlds/)
 
+▶ [Watch the 1-minute narrated demo](https://lana-20.github.io/pocket-worlds/demo/pocket-worlds-demo.mp4) · [captions](demo/pocket-worlds-demo.srt)
+
 | Short | Story | Look |
 |---|---|---|
 | [Long drop](videos/1-long-drop.mp4) | A small courier steps off a ledge at the top of a city built inside a well. The seedling in the pot has one job: reach the dark at the bottom. | Soft grain and prism light |
