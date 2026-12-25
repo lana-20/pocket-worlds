@@ -4,8 +4,9 @@
   "type": "module",
   "scripts": {
     "render": "node render.mjs",
-    "all": "for s in 1-long-drop 2-answer 3-halfway 4-fair-trade 5-night-shift 6-loose-thread 7-night-light; do node render.mjs $s || exit 1; done",
-    "images": "node images.mjs"
+    "all": "for s in 1-long-drop 2-answer 3-halfway 4-fair-trade 5-night-shift 6-loose-thread 7-night-light 8-downhill 9-neural-love 10-big-softie; do node render.mjs $s || exit 1; done",
+    "images": "node images.mjs",
+    "hills": "node hills.mjs 1.5"
   },
   "dependencies": {
     "@napi-rs/canvas": "^1.2.1"

@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pocket worlds: seven tiny sci-fi shorts — Daisy Lady Bug</title>
-<meta name="description" content="Seven nine-second sci-fi shorts with tiny heroes and big places. Every frame is drawn in code and every sound is synthesized.">
+<title>Pocket worlds: ten tiny sci-fi shorts — Daisy Lady Bug</title>
+<meta name="description" content="Ten nine-second sci-fi shorts with tiny heroes and big places. Every frame is drawn in code and every sound is synthesized.">
 <link rel="canonical" href="https://www.daisyladybug.com/pocket-worlds/">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <meta name="theme-color" content="#1b2450">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Daisy Lady Bug">
-<meta property="og:title" content="Pocket worlds: seven tiny sci-fi shorts">
-<meta property="og:description" content="Seven nine-second sci-fi shorts with tiny heroes and big places. Every frame is drawn in code and every sound is synthesized.">
+<meta property="og:title" content="Pocket worlds: ten tiny sci-fi shorts">
+<meta property="og:description" content="Ten nine-second sci-fi shorts with tiny heroes and big places. Every frame is drawn in code and every sound is synthesized.">
 <meta property="og:url" content="https://www.daisyladybug.com/pocket-worlds/">
 <meta property="og:image" content="https://www.daisyladybug.com/pocket-worlds/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Posters for the seven Pocket worlds shorts against a dusk sky">
+<meta property="og:image:alt" content="Posters for the ten Pocket worlds shorts against a dusk sky">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
@@ -27,8 +27,9 @@ html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);
 .band{padding:clamp(48px,7vw,96px) max(4vw,18px)}.wrap{max-width:1080px;margin:0 auto}
 h1,h2{font-weight:800;letter-spacing:-.025em;line-height:1.03;margin:0}h1{font-size:clamp(46px,8.5vw,96px)}h2{font-size:clamp(36px,5vw,58px)}
 h3{font-size:15px;font-weight:700;margin:26px 0 10px}
-.sky{position:relative;overflow:hidden;height:min(860px,100svh);min-height:660px;color:#fffaf2;text-align:center;background:linear-gradient(180deg,#141b40 0%,#3b3f80 34%,#b56d8c 64%,#f2963a 88%)}
-.sky canvas,.hill{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.hill{top:auto;bottom:-1px;height:24%}
+.sky{position:relative;overflow:hidden;height:min(860px,100svh);min-height:660px;color:#fffaf2;text-align:center;background:linear-gradient(180deg,#0f1638 0%,#252c62 22%,#51508f 42%,#96648f 57%,#d9807a 68%,#f4a45c 77%,#ffcf86 86%)}
+.sky::after{content:"";position:absolute;inset:auto 0 0;height:15%;background:linear-gradient(transparent,var(--bg));z-index:1;pointer-events:none}
+.sky canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .intro{position:relative;z-index:2;padding:clamp(56px,9vh,100px) 20px 0;pointer-events:none;text-shadow:0 2px 18px rgba(20,27,64,.45)}
 .intro p{font-size:clamp(18px,2.2vw,23px);font-weight:600;max-width:31em;margin:18px auto 0;text-wrap:balance}
 #hint{font-size:15px;margin-top:14px}
@@ -51,37 +52,38 @@ button:hover{transform:translateY(-2px)}.beats{display:flex;flex-wrap:wrap;gap:8
 .pal{display:flex;padding-top:3px}.pal span{width:26px;height:26px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3);margin-right:-6px}
 summary{cursor:pointer;font-weight:700;padding:10px 0}details p{max-width:38em;margin:4px 0 14px}
 .how{background:light-dark(#e9efdc,#1b231a)}.how .wrap{max-width:760px}.how p{font-size:19px}.how a,footer a{color:inherit;font-weight:700;text-underline-offset:3px}
-footer{padding:34px max(4vw,18px) 44px;display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between;max-width:1160px;margin:0 auto}footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+footer{position:relative;overflow:hidden;height:min(860px,100svh);min-height:600px;color:#fffaf2;background:#0b3547 linear-gradient(180deg,light-dark(#e9efdc,#1b231a) 0%,light-dark(#efc3bd,#2a2140) 7%,light-dark(#94609a,#36235a) 13%,#40275f 19%,#6f3c7e 27%,#b06a96 40%,#d99aa0 52%)}
+footer canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.foot{position:absolute;inset:auto 0 0;padding:64px max(4vw,18px) 22px;display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between;background:linear-gradient(transparent,rgba(5,28,42,.86) 56px)}footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
 @media(max-width:760px){.world .wrap,.world:nth-of-type(odd) .wrap{grid-template-columns:1fr;gap:44px}.world:nth-of-type(odd) .film{order:0}.film{max-width:290px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header class="sky" id="sky"><canvas id="stars" aria-hidden="true"></canvas>
-<svg class="hill" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--m1)" d="M0 90Q220 10 480 80T960 60T1200 90V220H0Z"/><path fill="var(--m0)" d="M0 140Q300 70 620 130T1200 110V220H0Z"/><path fill="var(--m2)" d="M0 185Q260 140 560 180T1200 165V220H0Z"/></svg>
-<div class="intro"><h1>Pocket worlds</h1><p>Seven nine-second sci-fi shorts about tiny heroes in very big places.</p><p id="hint">Throw a sticker around, or tap one to visit its world.</p></div>
-<a class="sk" href="#1-long-drop" aria-label="Go to Long drop" draggable="false"><img src="assets/1-long-drop-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#2-answer" aria-label="Go to Answer" draggable="false"><img src="assets/2-answer-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#3-halfway" aria-label="Go to Halfway" draggable="false"><img src="assets/3-halfway-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#4-fair-trade" aria-label="Go to Fair trade" draggable="false"><img src="assets/4-fair-trade-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#5-night-shift" aria-label="Go to Night shift" draggable="false"><img src="assets/5-night-shift-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#6-loose-thread" aria-label="Go to Loose thread" draggable="false"><img src="assets/6-loose-thread-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#7-night-light" aria-label="Go to Night light" draggable="false"><img src="assets/7-night-light-sticker.jpg" alt="" width="360" height="360" draggable="false"></a></header>
+<div class="intro"><h1>Pocket worlds</h1><p>Ten nine-second sci-fi shorts about tiny heroes in very big places.</p><p id="hint">Throw a sticker around, or tap one to visit its world.</p></div>
+<a class="sk" href="#1-long-drop" aria-label="Go to Long drop" draggable="false"><img src="assets/1-long-drop-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#2-answer" aria-label="Go to Answer" draggable="false"><img src="assets/2-answer-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#3-halfway" aria-label="Go to Halfway" draggable="false"><img src="assets/3-halfway-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#4-fair-trade" aria-label="Go to Fair trade" draggable="false"><img src="assets/4-fair-trade-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#5-night-shift" aria-label="Go to Night shift" draggable="false"><img src="assets/5-night-shift-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#6-loose-thread" aria-label="Go to Loose thread" draggable="false"><img src="assets/6-loose-thread-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#7-night-light" aria-label="Go to Night light" draggable="false"><img src="assets/7-night-light-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#8-downhill" aria-label="Go to Downhill" draggable="false"><img src="assets/8-downhill-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#9-neural-love" aria-label="Go to Neural love" draggable="false"><img src="assets/9-neural-love-sticker.jpg" alt="" width="360" height="360" draggable="false"></a><a class="sk" href="#10-big-softie" aria-label="Go to Big softie" draggable="false"><img src="assets/10-big-softie-sticker.jpg" alt="" width="360" height="360" draggable="false"></a></header>
 <main>
-<section class="world band" id="1-long-drop" style="--a:#e4472b;--b:#e9b23c"><div class="wrap">
+<section class="world band" id="1-long-drop" style="--a:#c25a41;--b:#dba54e"><div class="wrap">
 <div class="film"><video controls playsinline preload="none" width="1080" height="1920" poster="assets/1-long-drop.jpg" src="videos/1-long-drop.mp4" aria-label="Long drop, a nine-second animated short"></video></div>
 <div class="copy"><span class="badge" aria-hidden="true">1</span><h2>Long drop</h2><p class="story">A small courier steps off a ledge at the top of a city built inside a well. The seedling in the pot has one job: reach the dark at the bottom.</p>
 <h3>Jump to a moment</h3><div class="beats"><button type="button" data-t="0"><i>0s</i>Leap</button><button type="button" data-t="2"><i>2s</i>Umbrella</button><button type="button" data-t="3.6"><i>3.6s</i>Dive</button><button type="button" data-t="5.9"><i>5.9s</i>Landing</button><button type="button" data-t="6.4"><i>6.4s</i>Bloom</button></div>
-<ul class="facts"><li><b>Look</b>Cut paper</li><li><b>Rhythm</b>Falling fast, floating slow</li><li><b>Colors</b><span class="pal"><span style="background:#1f3a5f" title="#1f3a5f"></span><span style="background:#e4472b" title="#e4472b"></span><span style="background:#e9b23c" title="#e9b23c"></span><span style="background:#f3e7cf" title="#f3e7cf"></span></span></li></ul>
-<details><summary>Read the scene brief</summary><p>A tall city lines the walls of a deep well. A round red courier carries a potted seedling from the bright top to the dark floor. Fall fast, snap an umbrella open, weave past washing lines, then dive again. Where the pot lands, a shaft of light arrives and every window switches on. Flat cut paper, hard shadows, visible grain.</p><button type="button" class="cp">Copy brief</button></details></div>
+<ul class="facts"><li><b>Look</b>Matte grain</li><li><b>Rhythm</b>Falling fast, floating slow</li><li><b>Colors</b><span class="pal"><span style="background:#6c4f78" title="#6c4f78"></span><span style="background:#c25a41" title="#c25a41"></span><span style="background:#dba54e" title="#dba54e"></span><span style="background:#f3e6cf" title="#f3e6cf"></span></span></li></ul>
+<details><summary>Read the scene brief</summary><p>A tall city lines the walls of a deep well, peach at the top and indigo at the bottom. A courier in a rust coat carries a potted seedling down to the dark floor. Fall fast, snap an umbrella open, weave past washing lines, then dive again. Where the pot lands, a shaft of light arrives and every window switches on. Flat matte color, soft gradients made of fine speckle, no shine.</p><button type="button" class="cp">Copy brief</button></details></div>
 </div></section>
-<section class="world band" id="2-answer" style="--a:#e6e0c8;--b:#ff6f52"><div class="wrap">
+<section class="world band" id="2-answer" style="--a:#3f8f97;--b:#f2b45e"><div class="wrap">
 <div class="film"><video controls playsinline preload="none" width="1080" height="1920" poster="assets/2-answer.jpg" src="videos/2-answer.mp4" aria-label="Answer, a nine-second animated short"></video></div>
-<div class="copy"><span class="badge" aria-hidden="true">2</span><h2>Answer</h2><p class="story">A lonely buoy sends three notes across an empty sea. The water goes completely still. Then it replies.</p>
+<div class="copy"><span class="badge" aria-hidden="true">2</span><h2>Answer</h2><p class="story">A lonely bottle sends three notes across an empty sea. The water goes completely still. Then it replies.</p>
 <h3>Jump to a moment</h3><div class="beats"><button type="button" data-t="0"><i>0s</i>Three notes</button><button type="button" data-t="1.9"><i>1.9s</i>Stillness</button><button type="button" data-t="2.8"><i>2.8s</i>Three echoes</button><button type="button" data-t="4.3"><i>4.3s</i>A giant rises</button><button type="button" data-t="6.5"><i>6.5s</i>A wink back</button></div>
-<ul class="facts"><li><b>Look</b>Engraved lines</li><li><b>Rhythm</b>Call, silence, response</li><li><b>Colors</b><span class="pal"><span style="background:#08211f" title="#08211f"></span><span style="background:#e6e0c8" title="#e6e0c8"></span><span style="background:#ff6f52" title="#ff6f52"></span><span style="background:#ffd36b" title="#ffd36b"></span></span></li></ul>
-<details><summary>Read the scene brief</summary><p>Draw a night ocean using only stacked horizontal lines. A small buoy pings three times and rings spread through the lines. Flatten everything to silence. The sea copies the rhythm, then bends its own lines into a huge portrait of the buoy, and the two lamps blink at each other. Dark green, bone, coral, gold.</p><button type="button" class="cp">Copy brief</button></details></div>
+<ul class="facts"><li><b>Look</b>Glass and swirling oil</li><li><b>Rhythm</b>Call, silence, response</li><li><b>Colors</b><span class="pal"><span style="background:#16323a" title="#16323a"></span><span style="background:#3f8f97" title="#3f8f97"></span><span style="background:#c9566b" title="#c9566b"></span><span style="background:#f2cf8a" title="#f2cf8a"></span></span></li></ul>
+<details><summary>Read the scene brief</summary><p>A corked glass bottle floats on a night sea covered in slow, swirling oil colors. The letter inside glows three times, and each glow spreads across the water as a ring of light. Let everything go still. Three lights answer from the horizon, then a giant bottle full of stars rises out of the sea, and the two glow at each other.</p><button type="button" class="cp">Copy brief</button></details></div>
 </div></section>
-<section class="world band" id="3-halfway" style="--a:#96405c;--b:#e8894a"><div class="wrap">
+<section class="world band" id="3-halfway" style="--a:#1f7a55;--b:#e7a6ae"><div class="wrap">
 <div class="film"><video controls playsinline preload="none" width="1080" height="1920" poster="assets/3-halfway.jpg" src="videos/3-halfway.mp4" aria-label="Halfway, a nine-second animated short"></video></div>
 <div class="copy"><span class="badge" aria-hidden="true">3</span><h2>Halfway</h2><p class="story">A drill sets off for the center of a planet. At the very middle, something is already tapping from the other side.</p>
 <h3>Jump to a moment</h3><div class="beats"><button type="button" data-t="0"><i>0s</i>Dig</button><button type="button" data-t="2.9"><i>2.9s</i>Tap, tap, tap</button><button type="button" data-t="4.3"><i>4.3s</i>Breakthrough</button><button type="button" data-t="4.9"><i>4.9s</i>Hello</button><button type="button" data-t="6.2"><i>6.2s</i>The whole planet</button></div>
-<ul class="facts"><li><b>Look</b>Dithered pixels</li><li><b>Rhythm</b>Steady descent, sudden stop</li><li><b>Colors</b><span class="pal"><span style="background:#120b1e" title="#120b1e"></span><span style="background:#96405c" title="#96405c"></span><span style="background:#e8894a" title="#e8894a"></span><span style="background:#5ff0dc" title="#5ff0dc"></span></span></li></ul>
-<details><summary>Read the scene brief</summary><p>A chunky orange drill descends through striped rock full of spirals and crystals while a depth counter climbs. It stops. Three taps come from below. A teal drill breaks through, pointing up, and they trade lamp blinks. Cut to the planet in cross-section: one tunnel, dug from both ends. Five colors, big pixels.</p><button type="button" class="cp">Copy brief</button></details></div>
+<ul class="facts"><li><b>Look</b>Polished gemstone</li><li><b>Rhythm</b>Steady descent, sudden stop</li><li><b>Colors</b><span class="pal"><span style="background:#e7a6ae" title="#e7a6ae"></span><span style="background:#1f7a55" title="#1f7a55"></span><span style="background:#7a4fb0" title="#7a4fb0"></span><span style="background:#c98a4a" title="#c98a4a"></span></span></li></ul>
+<details><summary>Read the scene brief</summary><p>A copper drill digs down through a planet made of polished stone: rose quartz, malachite, marble, amethyst and rainbow bismuth. A depth counter climbs. It stops, and three taps come from below. A teal drill breaks through, pointing up, and the two meet inside a glowing crystal core. Cut to the planet sliced in half: one tunnel, dug from both ends.</p><button type="button" class="cp">Copy brief</button></details></div>
 </div></section>
 <section class="world band" id="4-fair-trade" style="--a:#e3b23c;--b:#c4452f"><div class="wrap">
 <div class="film"><video controls playsinline preload="none" width="1080" height="1920" poster="assets/4-fair-trade.jpg" src="videos/4-fair-trade.mp4" aria-label="Fair trade, a nine-second animated short"></video></div>
@@ -90,47 +92,164 @@ footer{padding:34px max(4vw,18px) 44px;display:flex;flex-wrap:wrap;gap:10px 26px
 <ul class="facts"><li><b>Look</b>Gold leaf and mosaic</li><li><b>Rhythm</b>A slow waltz of swaps</li><li><b>Colors</b><span class="pal"><span style="background:#e3b23c" title="#e3b23c"></span><span style="background:#24170f" title="#24170f"></span><span style="background:#c4452f" title="#c4452f"></span><span style="background:#2456b8" title="#2456b8"></span></span></li></ul>
 <details><summary>Read the scene brief</summary><p>A child in a flowered robe trades a striped pebble for a bell, a jellyfish jar and a moon. Every surface is gold leaf and tiny mosaic, and each tall shopkeeper wears one pattern: blocks, eyes, spirals or stars. A bird carries the pebble ahead to the last stall, where the robe is a quilt of them all. Won back, the pebble hatches into a golden moth.</p><button type="button" class="cp">Copy brief</button></details></div>
 </div></section>
-<section class="world band" id="5-night-shift" style="--a:#ff3fa0;--b:#8dff3a"><div class="wrap">
+<section class="world band" id="5-night-shift" style="--a:#ff5f9e;--b:#37b8b0"><div class="wrap">
 <div class="film"><video controls playsinline preload="none" width="1080" height="1920" poster="assets/5-night-shift.jpg" src="videos/5-night-shift.mp4" aria-label="Night shift, a nine-second animated short"></video></div>
 <div class="copy"><span class="badge" aria-hidden="true">5</span><h2>Night shift</h2><p class="story">It has rained over the city for as long as anyone remembers. A window washer starts on the glass and finds out why.</p>
 <h3>Jump to a moment</h3><div class="beats"><button type="button" data-t="0"><i>0s</i>Rain</button><button type="button" data-t="0.9"><i>0.9s</i>First wipe</button><button type="button" data-t="2.5"><i>2.5s</i>Sunlight</button><button type="button" data-t="5.1"><i>5.1s</i>Clear glass</button><button type="button" data-t="5.6"><i>5.6s</i>Morning</button></div>
-<ul class="facts"><li><b>Look</b>Text characters</li><li><b>Rhythm</b>Four wipes and a reveal</li><li><b>Colors</b><span class="pal"><span style="background:#150b2e" title="#150b2e"></span><span style="background:#ff3fa0" title="#ff3fa0"></span><span style="background:#8dff3a" title="#8dff3a"></span><span style="background:#ffd166" title="#ffd166"></span></span></li></ul>
-<details><summary>Read the scene brief</summary><p>Build a rainy violet city out of text characters. A pink robot rides down on ropes and wipes the window in four long strokes. Behind the grime it was morning all along: warm sky, white sun, birds. The robot stops to look. Night is dense and flickering; morning is calm and bright.</p><button type="button" class="cp">Copy brief</button></details></div>
+<ul class="facts"><li><b>Look</b>Isometric murals</li><li><b>Rhythm</b>Four wipes and a reveal</li><li><b>Colors</b><span class="pal"><span style="background:#241a4a" title="#241a4a"></span><span style="background:#ff5f9e" title="#ff5f9e"></span><span style="background:#37b8b0" title="#37b8b0"></span><span style="background:#ffb27a" title="#ffb27a"></span></span></li></ul>
+<details><summary>Read the scene brief</summary><p>Look down on a dark city block through dirty, rainy glass, with lines of code raining behind it. A pink robot rides down on ropes and wipes the window in four long strokes. Behind the grime it was morning all along: a bright isometric city with murals on every wall, roof gardens and a warm sun. The robot stops to look.</p><button type="button" class="cp">Copy brief</button></details></div>
 </div></section>
 <section class="world band" id="6-loose-thread" style="--a:#ee6352;--b:#f2b134"><div class="wrap">
 <div class="film"><video controls playsinline preload="none" width="1080" height="1920" poster="assets/6-loose-thread.jpg" src="videos/6-loose-thread.mp4" aria-label="Loose thread, a nine-second animated short"></video></div>
 <div class="copy"><span class="badge" aria-hidden="true">6</span><h2>Loose thread</h2><p class="story">A rocket snags its fin on a striped planet and pulls. Row by row the planet comes undone, and someone inside is suddenly very cold.</p>
 <h3>Jump to a moment</h3><div class="beats"><button type="button" data-t="0"><i>0s</i>Snag</button><button type="button" data-t="1.6"><i>1.6s</i>Unravel</button><button type="button" data-t="4.2"><i>4.2s</i>Brr</button><button type="button" data-t="5.1"><i>5.1s</i>Knit</button><button type="button" data-t="7"><i>7s</i>Cozy</button></div>
 <ul class="facts"><li><b>Look</b>Knitted wool</li><li><b>Rhythm</b>Unravel, pause, knit</li><li><b>Colors</b><span class="pal"><span style="background:#2c4778" title="#2c4778"></span><span style="background:#ee6352" title="#ee6352"></span><span style="background:#f2b134" title="#f2b134"></span><span style="background:#f49ac1" title="#f49ac1"></span></span></li></ul>
-<details><summary>Read the scene brief</summary><p>Everything is knitted, stitch by stitch, on a deep blue blanket of stars. A small rocket catches a planet by its yarn and flies in loops until the whole thing unravels. A round chick is left shivering in the middle. The rocket turns back and spins the same yarn into a sweater and a bobble hat.</p><button type="button" class="cp">Copy brief</button></details></div>
+<details><summary>Read the scene brief</summary><p>Everything is a soft wool toy, photographed up close: ribbed yarn, loose fibers, a knitted blanket of stars. A small rocket catches a planet by its yarn and flies in loops until the whole thing unravels. A round chick is left shivering in the middle. The rocket turns back and spins the same yarn into a sweater and a bobble hat.</p><button type="button" class="cp">Copy brief</button></details></div>
 </div></section>
-<section class="world band" id="7-night-light" style="--a:#1fa39a;--b:#ffd34d"><div class="wrap">
+<section class="world band" id="7-night-light" style="--a:#17a99a;--b:#ffc93f"><div class="wrap">
 <div class="film"><video controls playsinline preload="none" width="1080" height="1920" poster="assets/7-night-light.jpg" src="videos/7-night-light.mp4" aria-label="Night light, a nine-second animated short"></video></div>
 <div class="copy"><span class="badge" aria-hidden="true">7</span><h2>Night light</h2><p class="story">A lamp keeper hops across a dark window, lighting one pane at a time. One round pane won’t light. It might just be asleep.</p>
 <h3>Jump to a moment</h3><div class="beats"><button type="button" data-t="0"><i>0s</i>First pane</button><button type="button" data-t="2.8"><i>2.8s</i>A closed eye</button><button type="button" data-t="3.4"><i>3.4s</i>Knock, knock</button><button type="button" data-t="4.4"><i>4.4s</i>All the lights</button><button type="button" data-t="6"><i>6s</i>Awake</button></div>
-<ul class="facts"><li><b>Look</b>Stained glass</li><li><b>Rhythm</b>Single notes, then a flood</li><li><b>Colors</b><span class="pal"><span style="background:#27357e" title="#27357e"></span><span style="background:#1fa39a" title="#1fa39a"></span><span style="background:#ffd34d" title="#ffd34d"></span><span style="background:#ff7f6b" title="#ff7f6b"></span></span></li></ul>
-<details><summary>Read the scene brief</summary><p>Start close on a dark stained-glass window. A tiny pink keeper hops from pane to pane, and each landing lights the glass and plays a note. At a big round pane, the keeper knocks twice. Light floods outward as the view pulls back: the window is a whale among the stars, and it opens one eye.</p><button type="button" class="cp">Copy brief</button></details></div>
+<ul class="facts"><li><b>Look</b>Sunlit stained glass</li><li><b>Rhythm</b>Single notes, then a flood</li><li><b>Colors</b><span class="pal"><span style="background:#2747b8" title="#2747b8"></span><span style="background:#17a99a" title="#17a99a"></span><span style="background:#ffc93f" title="#ffc93f"></span><span style="background:#cf3350" title="#cf3350"></span></span></li></ul>
+<details><summary>Read the scene brief</summary><p>Start close on a dark stained-glass window: streaky, bubbled glass held in rounded lead. A tiny pink keeper hops from pane to pane by lantern light, and each landing lights the glass and plays a note. At a big round pane, the keeper knocks twice. Sunrise floods outward as the view pulls back to a stone arch, with a slowly turning rose window, water lilies and a whale that opens one eye. Golden shafts drift across the glass, and dust floats in the light.</p><button type="button" class="cp">Copy brief</button></details></div>
+</div></section>
+<section class="world band" id="8-downhill" style="--a:#e23a4c;--b:#5b43c4"><div class="wrap">
+<div class="film"><video controls playsinline preload="none" width="1080" height="1920" poster="assets/8-downhill.jpg" src="videos/8-downhill.mp4" aria-label="Downhill, a nine-second animated short"></video></div>
+<div class="copy"><span class="badge" aria-hidden="true">8</span><h2>Downhill</h2><p class="story">A paper traveler wants the lowest point in the land. The first dip feels like the end of the road, but it’s only a dip.</p>
+<h3>Jump to a moment</h3><div class="beats"><button type="button" data-t="0"><i>0s</i>Red hilltop</button><button type="button" data-t="1.1"><i>1.1s</i>Shorter steps</button><button type="button" data-t="2.9"><i>2.9s</i>Stuck</button><button type="button" data-t="3.9"><i>3.9s</i>Big leap</button><button type="button" data-t="6"><i>6s</i>The minimum</button></div>
+<ul class="facts"><li><b>Look</b>Layered paper</li><li><b>Rhythm</b>Quick hops, one brave jump</li><li><b>Colors</b><span class="pal"><span style="background:#e23a4c" title="#e23a4c"></span><span style="background:#f6c83f" title="#f6c83f"></span><span style="background:#37bfc4" title="#37bfc4"></span><span style="background:#5b43c4" title="#5b43c4"></span></span></li></ul>
+<details><summary>Read the scene brief</summary><p>Build a landscape from stacked sheets of cut paper, red at the hilltop and violet in the valley. It’s a map of gradient descent, with the real formula on the base. A paper traveler hops downhill, and the steps shrink as the slope flattens. They get stuck in a false valley, then make one big leap and find the true minimum. Flowers open all over the hills.</p><button type="button" class="cp">Copy brief</button></details></div>
+</div></section>
+<section class="world band" id="9-neural-love" style="--a:#ff4fc3;--b:#27e0ff"><div class="wrap">
+<div class="film"><video controls playsinline preload="none" width="1080" height="1920" poster="assets/9-neural-love.jpg" src="videos/9-neural-love.mp4" aria-label="Neural love, a nine-second animated short"></video></div>
+<div class="copy"><span class="badge" aria-hidden="true">9</span><h2>Neural love</h2><p class="story">One mind keeps sending sparks to another. Two fall short. The third one gets an answer.</p>
+<h3>Jump to a moment</h3><div class="beats"><button type="button" data-t="0"><i>0s</i>Waking up</button><button type="button" data-t="1.3"><i>1.3s</i>First spark</button><button type="button" data-t="2.5"><i>2.5s</i>Second try</button><button type="button" data-t="3.4"><i>3.4s</i>An answer</button><button type="button" data-t="4.6"><i>4.6s</i>Connected</button><button type="button" data-t="6.4"><i>6.4s</i>One heart</button></div>
+<ul class="facts"><li><b>Look</b>Glowing thread</li><li><b>Rhythm</b>Call, call, answer, heartbeat</li><li><b>Colors</b><span class="pal"><span style="background:#0a0626" title="#0a0626"></span><span style="background:#ff4fc3" title="#ff4fc3"></span><span style="background:#27e0ff" title="#27e0ff"></span><span style="background:#b06cff" title="#b06cff"></span></span></li></ul>
+<details><summary>Read the scene brief</summary><p>Two figures in dark glass, woven inside with glowing threads, face each other over still water. Behind them, a waterfall of light runs cold and blue. One sends a spark, and it falls into the water. So does the next. Then the other figure lights up. Their sparks meet, color floods the falls, and the threads between them tie themselves into a heart.</p><button type="button" class="cp">Copy brief</button></details></div>
+</div></section>
+<section class="world band" id="10-big-softie" style="--a:#f7a9b4;--b:#c5b2ea"><div class="wrap">
+<div class="film"><video controls playsinline preload="none" width="1080" height="1920" poster="assets/10-big-softie.jpg" src="videos/10-big-softie.mp4" aria-label="Big softie, a nine-second animated short"></video></div>
+<div class="copy"><span class="badge" aria-hidden="true">10</span><h2>Big softie</h2><p class="story">A small girl climbs a very large cat with a flower to deliver. The cat never wakes up, but it does say thank you.</p>
+<h3>Jump to a moment</h3><div class="beats"><button type="button" data-t="0"><i>0s</i>Tiptoe</button><button type="button" data-t="1.1"><i>1.1s</i>The climb</button><button type="button" data-t="3.9"><i>3.9s</i>Don’t move</button><button type="button" data-t="4.5"><i>4.5s</i>Special delivery</button><button type="button" data-t="5.3"><i>5.3s</i>Purr</button></div>
+<ul class="facts"><li><b>Look</b>Fur and soft pastels</li><li><b>Rhythm</b>Soft hops, then a long purr</li><li><b>Colors</b><span class="pal"><span style="background:#f0a66c" title="#f0a66c"></span><span style="background:#f7a9b4" title="#f7a9b4"></span><span style="background:#c5b2ea" title="#c5b2ea"></span><span style="background:#b5d3ea" title="#b5d3ea"></span></span></li></ul>
+<details><summary>Read the scene brief</summary><p>A giant ginger cat sleeps among flowers as tall as trees, in soft morning light. A small girl with a big halo of curls and a long pink dress carries a flower up its tail, its side and its cheek. An ear twitches, and she freezes. She tucks the flower behind the ear. The cat keeps sleeping, but it starts to purr, and the purr shakes petals loose from every flower. We only ever see the girl from behind.</p><button type="button" class="cp">Copy brief</button></details></div>
 </div></section>
 <section class="how band"><div class="wrap"><h2>Drawn, not filmed</h2>
 <p>Each short is a small program. Give it a moment in time and it draws that exact frame, so the same code always makes the same film. The music and sound effects are synthesized too: no samples, no stock clips, no camera.</p>
 <p>The whole studio is open source. Change a color, slow a scene down or build a world of your own from the <a href="https://github.com/lana-20/pocket-worlds">source on GitHub</a>.</p></div></section>
 </main>
-<footer><span>Made by <a href="https://www.daisyladybug.com/">Daisy Lady Bug</a></span><nav aria-label="More"><a href="https://www.daisyladybug.com/sticker-standup/">Sticker standup</a><a href="https://github.com/lana-20">GitHub</a></nav></footer>
+<footer id="ground"><canvas id="land" aria-hidden="true"></canvas><div class="foot"><span>Made by <a href="https://www.daisyladybug.com/">Daisy Lady Bug</a></span><nav aria-label="More"><a href="https://www.daisyladybug.com/sticker-standup/">Sticker standup</a><a href="https://github.com/lana-20">GitHub</a></nav></div></footer>
 <script>
 const sky=document.getElementById('sky'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,cv=document.getElementById('stars'),c=cv.getContext('2d');
-let W,H,S;const els=[...document.querySelectorAll('.sk')];
-const st=els.map((e,i)=>({e,x:0,y:0,vx:0,vy:0,r:[-9,6,-4,8,-6,5,-8][i],w:0}));
-function size(first){const ow=W,oh=H;W=sky.clientWidth;H=sky.clientHeight;S=els[0].offsetWidth;cv.width=W;cv.height=H;
-  if(first){const narrow=W<700;st.forEach((s,i)=>{s.x=narrow?[.06,.64,.35,.04,.66,.3,.64][i]*W:W*(.5+(i-3)*.135)-S/2;s.y=H*(narrow?[.47,.46,.56,.65,.64,.76,.8][i]:[.58,.47,.62,.46,.61,.48,.59][i])})}
-  else st.forEach(s=>{s.x*=W/ow;s.y*=H/oh});put();stars(0)}
+let W,H,S,rb;const els=[...document.querySelectorAll('.sk')];
+const st=els.map((e,i)=>({e,x:0,y:0,vx:0,vy:0,r:[-9,6,-4,8,-6,5,-8,7,-5,9][i],w:0}));
+function size(first){const ow=W,oh=H;W=sky.clientWidth;H=sky.clientHeight;S=els[0].offsetWidth;dpr=Math.min(1.5,devicePixelRatio||1);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);sizeLand(first);
+  if(first){const narrow=W<700;st.forEach((s,i)=>{s.x=narrow?[.05,.385,.71,.2,.57,.04,.37,.71,.18,.55][i]*W:W*(.5+(i%5-2)*.172+(i>4?.022:-.022))-S/2;s.y=H*(narrow?[.40,.385,.41,.525,.535,.65,.66,.64,.775,.785][i]:[.52,.47,.53,.46,.52,.76,.73,.77,.72,.75][i])})}
+  else st.forEach(s=>{s.x*=W/ow;s.y*=H/oh});put();scene(0)}
 function put(){st.forEach(s=>{s.x=Math.max(0,Math.min(W-S,s.x));s.y=Math.max(0,Math.min(H-S,s.y));s.e.style.transform=`translate(${s.x}px,${s.y}px) rotate(${s.r}deg)`})}
-const rnd=k=>{const v=Math.sin(k)*43758.5453;return v-Math.floor(v)},dots=Array.from({length:110},(_,i)=>[rnd(i*127.1+1),rnd(i*311.7+2)]);
-function stars(t){c.clearRect(0,0,W,H);c.fillStyle='#fffaf2';for(let i=0;i<110;i++){c.globalAlpha=(.35+.5*Math.abs(Math.sin(i*7+t/1600)))*(1-dots[i][1]*.8);c.beginPath();c.arc(dots[i][0]*W,dots[i][1]*H*.52,1+i%3*.5,0,7);c.fill()}c.globalAlpha=1}
-let drag=null,seen=true,last=0;
-function tick(t){const d=Math.min(.03,(t-last)/1000);last=t;
+const rnd=k=>{const v=Math.sin(k*127.1+17.3)*43758.5453;return v-Math.floor(v)},mk=(w,h)=>{const e=document.createElement('canvas');e.width=w;e.height=h;return e},sst=(a,b,v)=>{v=Math.max(0,Math.min(1,(v-a)/(b-a)));return v*v*(3-2*v)};
+const NT=Float32Array.from({length:65536},(_,i)=>rnd(i+.37)),vn=(a,b)=>{const i=Math.floor(a),j=Math.floor(b);let p=a-i,q=b-j;p*=p*(3-2*p);q*=q*(3-2*q);const n=(u,v)=>NT[((v&255)<<8)+(u&255)],m=n(i,j)+(n(i+1,j)-n(i,j))*p;return m+(n(i,j+1)+(n(i+1,j+1)-n(i,j+1))*p-m)*q},fbm=(a,b)=>vn(a,b)*.5+vn(a*2.1+7,b*2.1+3)*.27+vn(a*4.3+1,b*4.3+9)*.15+vn(a*8.7+5,b*8.7+2)*.08;
+// A cloud lit from below by the low sun
+function cloud(seed){
+  const w=420,h=240,e=mk(w,h),g=e.getContext('2d'),im=g.createImageData(w,h),D=im.data,A=new Float32Array(w*h),F=new Float32Array(w*h),L=[];
+  for(let i=0;i<26;i++){const q=rnd(seed+i),cx=.5+(q+rnd(seed+i+50)-1)*.4,ed=Math.abs(cx-.5);L.push([cx,.62-(.3-ed*.62)*rnd(seed+i+100),(.05+.06*rnd(seed+i+150))*(1.2-ed*1.5)])}
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){const nx=x/w,ny=y/h,u=nx*w/h,wx=nx+(fbm(u*4+seed,ny*4)-.5)*.07,wy=ny+(fbm(u*4,ny*4+seed)-.5)*.11;let m=0;for(const [a,b,k] of L){const dx=(wx-a)/k,dy=(wy-b)/(k*w/h);m+=Math.exp((1-dx*dx-dy*dy)/.16)}
+    let d=.16*Math.log(m+1e-9);if(d<-.8)continue;const f=fbm(u*6+seed,ny*8+seed),k=y*w+x;d=d+(f-.5)*1.1+(vn(u*34,ny*40+seed)-.5)*.16-sst(.68,.84,ny)*.9-(1-sst(0,.12,nx)*sst(1,.88,nx)*sst(0,.12,ny));A[k]=sst(-.1,.75,d);F[k]=f}
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){const k=y*w+x,al=A[k];if(!al)continue;let lit=0;for(const [o,q] of[[3,.3],[7,.26],[13,.2],[21,.14],[32,.1]])lit+=q*Math.max(0,al-(A[Math.min(h-1,y+o)*w+x]));const thin=1-al,v=Math.min(1,Math.pow(Math.min(1,lit*1.5),.75)+thin*.35+Math.max(0,F[k]-.55)*.7),o=k*4;
+    for(let j=0;j<3;j++)D[o+j]=v<.5?[82,74,122][j]+([206,112,124][j]-[82,74,122][j])*v*2:[206,112,124][j]+([255,212,146][j]-[206,112,124][j])*(v-.5)*2;D[o+3]=al*235}
+  g.putImageData(im,0,0);return e}
+const clouds=[[.02,.20,.62],[.30,.10,.42],[.62,.17,.55],[.90,.07,.5],[.14,.47,.86],[.50,.41,.6],[.80,.44,1],[.36,.60,.75],[1.02,.58,.66]].map(([x,y,z],i)=>({x,y,z,i})).sort((a,b)=>a.z-b.z),SPR=[],BANK=Array.from({length:13},(_,i)=>[-.35+i*.142,[.90,.955,.93,.985][i%4],[.95,1.15,.85,1.25][i%4],(i*3+1)%4,i%2?1:-1,.6+.5*(i%3)]).sort((a,b)=>a[1]-b[1]);
+let shoot=null,T=0,dpr=1;
+const sunX=()=>W*.66,sunY=()=>H*.80;
+// Spiral galaxies, painted face-on, then tilted and turned
+function galaxy(seed,[core,arm,dust]){
+  const n=360,e=mk(n,n),g=e.getContext('2d'),R=n/2;g.translate(R,R);g.globalCompositeOperation='lighter';const ball=(x,y,r,col,a)=>{const q=g.createRadialGradient(x,y,0,x,y,r);q.addColorStop(0,`rgba(${col},${a})`);q.addColorStop(1,`rgba(${col},0)`);g.fillStyle=q;g.fillRect(x-r,y-r,2*r,2*r)};
+  ball(0,0,R*.95,arm,.16);for(let i=0;i<420;i++){const u=rnd(seed+i)**.8,a=(i%2)*Math.PI+u*7.2+(rnd(seed+i+500)-.5)*.55,d=R*(.07+.80*u);ball(Math.cos(a)*d,Math.sin(a)*d,(8+20*rnd(seed+i+900))*(.6+.6*u),i%7==0?dust:arm,.17*(1.1-u))}
+  for(let i=0;i<2600;i++){const u=rnd(seed+i+2e3)**.75,a=(i%2)*Math.PI+u*7.2+(rnd(seed+i+5e3)+rnd(seed+i+8e3)-1)*(i%5?.62:2.6),d=R*(.05+.88*u),b=rnd(seed+i+11e3);g.fillStyle=`rgba(${i%9==0?dust:i%3?'255,250,244':core},${(.2+.8*b*b)*(1.15-u)})`;g.beginPath();g.arc(Math.cos(a)*d,Math.sin(a)*d,.35+.95*b**4,0,7);g.fill()}
+  g.globalCompositeOperation='destination-out';for(let i=0;i<150;i++){const u=.10+.72*i/150,a=(i%2)*Math.PI+u*7.2-.42,d=R*(.07+.8*u);ball(Math.cos(a)*d,Math.sin(a)*d,5+9*u,'0,0,0',.30)}
+  g.globalCompositeOperation='lighter';ball(0,0,R*.34,core,.75);ball(0,0,R*.13,'255,252,240',1);return e}
+const GAL=[[.145,.185,.30,-.5,.44,.050,0],[.875,.235,.23,.62,.52,-.062,1],[.405,.375,.115,.25,.40,.085,2],[.655,.050,.085,-.9,.6,-.1,1]],GS=[];
+[[3,['255,226,178','150,170,255','255,130,190']],[41,['255,236,206','220,150,255','120,220,255']],[87,['255,240,214','130,215,240','255,176,140']]].forEach(([k,p],i)=>setTimeout(()=>{GS[i]={img:galaxy(k,p),a:0};if(still)scene(0)},30+i*70));
+// Sail creatures: a spine of mirrored spheres wearing pleated organza wings
+const orb=(()=>{const n=96,e=mk(n,n),g=e.getContext('2d'),r=n/2-3;g.save();g.beginPath();g.arc(n/2,n/2,r,0,7);g.clip();let q=g.createLinearGradient(0,0,0,n);[[0,'#eef0ff'],[.16,'#8f97cf'],[.36,'#2c2f63'],[.50,'#8a4f74'],[.565,'#ffd9a0'],[.60,'#fff2cf'],[.64,'#5b3d4e'],[.80,'#20182c'],[1,'#8a7fa8']].forEach(([p,c])=>q.addColorStop(p,c));g.fillStyle=q;g.fillRect(0,0,n,n);
+  g.fillStyle='rgba(30,20,48,.55)';g.beginPath();g.ellipse(n*.5,n*1.02,n*.55,n*.40,0,0,7);g.fill();q=g.createRadialGradient(n/2,n/2,r*.62,n/2,n/2,r);q.addColorStop(0,'rgba(14,10,34,0)');q.addColorStop(1,'rgba(14,10,34,.75)');g.fillStyle=q;g.fillRect(0,0,n,n);q=g.createRadialGradient(n*.34,n*.28,0,n*.34,n*.28,n*.2);q.addColorStop(0,'rgba(255,255,255,1)');q.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=q;g.fillRect(0,0,n,n);g.restore();g.strokeStyle='#cfc8dc';g.lineWidth=3;g.beginPath();g.arc(n/2,n/2,r,0,7);g.stroke();g.strokeStyle='rgba(40,28,60,.6)';g.lineWidth=1;g.beginPath();g.arc(n/2,n/2,r-2.4,0,7);g.stroke();return e})();
+const HOLO=[[255,226,240],[255,176,226],[200,176,255],[160,214,255],[156,255,236],[232,255,206],[255,226,164],[255,190,190]],holo=(p,a)=>{p=((p%1)+1)%1*8;const i=p|0,q=p-i,A=HOLO[i],B=HOLO[(i+1)%8];return`rgba(${A.map((v,k)=>v+(B[k]-v)*q|0)},${a})`};
+const SAIL=[[-1.02,-.28,1.0,1.30,.02,.30,20,1],[-.10,.62,1.28,1.02,.22,.52,16,1],[.72,1.42,1.45,2.35,.50,.96,18,1.5]];
+function creature(s,t){
+  const X=W*(s.x+s.dx*Math.sin(t*s.w+s.p)),Y=H*(s.y+.035*Math.sin(t*s.w*2.3+s.p*2)),R=s.r*Math.min(158,62+W*.065),lean=s.tilt+.10*Math.sin(t*.23+s.p),fl=.5+.5*Math.sin(t*.62+s.p);
+  c.save();c.translate(X,Y+R*.05*Math.sin(t*.62+s.p-1.2));c.rotate(lean);c.lineCap='round';c.lineJoin='round';
+  const sp=v=>[R*.055*Math.sin(v*4-t*.7+s.p)*v,R*(-.42+v*1.06)];
+  for(const pass of[0,1])for(const m of pass?[1]:[-1])for(let w=2;w>=0;w--){const [a0,a1,l0,l1,r0,r1,n,tr]=SAIL[w],P=[];
+    for(let j=0;j<=n;j++){const u=j/n,[rx,ry]=sp(r0+(r1-r0)*u),a=a0+(a1-a0)*u,L=R*(l0+(l1-l0)*u)*(1+.06*Math.sin(u*9+w)),op=(.62+.38*fl-.10*w*fl)*(m*Math.sin(lean)>0?.93:1),ln=[];
+      for(let k=0;k<=9;k++){const q=k/9,wv=Math.sin(t*.95+s.p-q*3.1-u*2.2-w*.8)*.17*q**1.4*tr+Math.sin(t*1.7+s.p*2-q*6+u*5)*.035*q,pl=(j%2?1:-1)*R*.012*(.4+q),dr=q*q*R*(.16+.22*(w==2))*(1-fl*.55),e=a+wv+q*q*.24*(w?1:-.4);ln.push([rx+m*Math.cos(e)*L*q*op+pl*Math.sin(e)-R*.16*q*q*s.d*tr,ry+Math.sin(e)*L*q+dr+pl*Math.cos(e)])}P.push(ln)}
+    for(let j=0;j<n;j++){const A=P[j],B=P[j+1],h=j/n*.62+w*.23+t*.035+s.p+fl*.18,z=.5+.5*Math.sin(j*2.4+t*.5),g=c.createLinearGradient(...A[0],...A[9]);g.addColorStop(0,`rgba(255,246,232,${.62+.2*z})`);g.addColorStop(.28,holo(h,.40+.22*z));g.addColorStop(.62,holo(h+.22,.26+.2*z));g.addColorStop(.92,holo(h+.45,.20+.22*z));g.addColorStop(1,holo(h+.5,.5));c.fillStyle=g;c.beginPath();c.moveTo(...A[0]);for(let k=1;k<10;k++)c.lineTo(...A[k]);for(let k=9;k>=0;k--)c.lineTo(...B[k]);c.fill();
+      c.strokeStyle=`rgba(255,252,246,${.10+.26*z})`;c.lineWidth=.8;c.beginPath();A.forEach((p,k)=>k?c.lineTo(...p):c.moveTo(...p));c.stroke()}
+    c.strokeStyle='rgba(255,250,240,.62)';c.lineWidth=1.3;c.beginPath();P.forEach((l,k)=>k?c.lineTo(...l[9]):c.moveTo(...l[9]));c.stroke()}
+  for(const m of[-1,1]){const [hx,hy]=sp(-.03);c.strokeStyle='rgba(255,238,214,.8)';c.lineWidth=1.5;c.beginPath();c.moveTo(hx,hy);const ex=hx+m*R*(.20+.03*Math.sin(t*.8+s.p)),ey=hy-R*.34;c.bezierCurveTo(hx+m*R*.02,hy-R*.18,ex-m*R*.10,ey-R*.04,ex,ey);c.stroke();c.drawImage(orb,ex-R*.026,ey-R*.026,R*.052,R*.052)}
+  const Z=[.055,.040,.068,.092,.088,.082,.074,.064,.052,.038];let v=-.03;Z.forEach((r,i)=>{const [a,b]=sp(v),q=R*r;c.drawImage(orb,a-q,b-q,2*q,2*q);v+=(r+(Z[i+1]||0))*.94/1.06});
+  c.restore()}
+const FLY=[{x:.135,y:.36,dx:.045,w:.071,p:.6,r:1,tilt:.30,d:-1},{x:.862,y:.375,dx:.04,w:.058,p:3.4,r:.8,tilt:-.26,d:1}];
+const glow=(X,Y,r,col,a,k=c)=>{const g=k.createRadialGradient(X,Y,0,X,Y,r);g.addColorStop(0,`rgba(${col},${a})`);g.addColorStop(.35,`rgba(${col},${a*.35})`);g.addColorStop(1,`rgba(${col},0)`);k.fillStyle=g;k.fillRect(X-r,Y-r,2*r,2*r)};
+function scene(dt){
+  T+=dt;const t=T,wd=.7+.35*Math.sin(t*.21)+.22*Math.sin(t*.63+1.7)+.1*Math.sin(t*1.9),sx=sunX(),sy=sunY();c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);
+  for(let i=0;i<260;i++){const y=rnd(i+300)**1.4*H*.56,x=rnd(i+700)*W,b=rnd(i+40);c.globalAlpha=(.3+.7*b)*(1-y/(H*.6))*(.62+.38*Math.sin(t*(1.2+2*b)+i*7));c.fillStyle=['#fffaf2','#cfdcff','#ffe3c4'][i%3];c.beginPath();c.arc(x,y,.5+1.5*b**5+.4*b,0,7);c.fill()}
+  c.globalCompositeOperation='lighter';for(const [u,v,z,rot,sq,sp,k] of GAL){const e=GS[k];if(!e)continue;e.a=still?1:Math.min(1,e.a+dt*.2);const q=z*Math.min(W*1.15,H*1.25);c.save();c.globalAlpha=e.a*(1-v*.9);c.translate(u*W,v*H);c.rotate(rot);c.scale(1,sq);c.rotate(t*sp*1.6);c.drawImage(e.img,-q/2,-q/2,q,q);c.restore()}c.globalCompositeOperation='source-over';c.globalAlpha=1;
+  if(!shoot&&dt&&Math.random()<dt*.09)shoot={x:W*(.1+.7*Math.random()),y:H*(.04+.14*Math.random()),a:0,d:Math.random()>.5?1:-1};
+  if(shoot){shoot.a+=dt*1.25;const q=shoot.a,X=shoot.x+shoot.d*q*W*.2,Y=shoot.y+q*H*.11,g=c.createLinearGradient(X,Y,X-shoot.d*W*.09,Y-H*.05);g.addColorStop(0,`rgba(255,250,240,${.9*Math.sin(Math.min(1,q)*Math.PI)})`);g.addColorStop(1,'rgba(255,250,240,0)');c.strokeStyle=g;c.lineWidth=1.8;c.beginPath();c.moveTo(X,Y);c.lineTo(X-shoot.d*W*.09,Y-H*.05);c.stroke();if(q>=1)shoot=null}
+  c.globalCompositeOperation='lighter';glow(sx,sy,H*.95,'255,150,80',.42);glow(sx,sy,H*.3,'255,214,140',.65);
+  const R=Math.hypot(W,H)*.75;for(let i=0;i<17;i++){const an=-Math.PI*(.04+.92*(i+.5)/17)+Math.sin(t*.06+i*1.7)*.03,a=.03+.13*vn(t*.22+i*7.3,i*2.1)**2,w=.014+.03*rnd(i+60),g=c.createRadialGradient(sx,sy,H*.05,sx,sy,R);g.addColorStop(0,`rgba(255,226,166,${a*1.6})`);g.addColorStop(.4,`rgba(255,176,130,${a*.7})`);g.addColorStop(1,'rgba(240,150,170,0)');c.fillStyle=g;c.beginPath();c.moveTo(sx,sy);c.lineTo(sx+Math.cos(an-w)*R,sy+Math.sin(an-w)*R);c.lineTo(sx+Math.cos(an+w)*R,sy+Math.sin(an+w)*R);c.fill()}c.globalCompositeOperation='source-over';
+  const u=Math.min(660,260+W*.27);for(const k of clouds){const e=SPR[k.i%4];k.x+=wd*dt*.0065*k.z*(1200/Math.max(600,W));const w=u*k.z*1.25,h=w*.571;if(k.x*W>W+w*.55)k.x=-w*.55/W;if(!e)continue;e.a=still?1:Math.min(1,e.a+dt*.25);c.globalAlpha=e.a*(.72+.28*Math.min(1,k.z));c.save();c.translate(k.x*W,k.y*H);if(k.i%3==1)c.scale(-1,1);c.drawImage(e.img,-w/2,-h/2,w,h);c.restore()}c.globalAlpha=1;
+  let g=c.createRadialGradient(sx,sy,0,sx,sy,H*.06);g.addColorStop(0,'#fffdf0');g.addColorStop(.52,'#fff0bd');g.addColorStop(.62,'rgba(255,214,130,.55)');g.addColorStop(1,'rgba(255,190,110,0)');c.fillStyle=g;c.fillRect(sx-H*.06,sy-H*.06,H*.12,H*.12);
+  for(const f of FLY)creature(f,t);
+  for(const [x,y,z,k,m,sp] of BANK){const e=SPR[k];if(!e)continue;const w=u*z*1.5,h=w*.52;c.globalAlpha=e.a;c.save();c.translate(((x+t*.0016*sp+.4)%1.8-.4)*W,y*H+5*Math.sin(t*.18+x*9));c.scale(m,1);c.drawImage(e.img,-w/2,-h/2,w,h);c.restore()}c.globalAlpha=1}
+// The footer landscape: painted hills, opal trees and a meadow of glass shards
+const gd=document.getElementById('ground'),gv=document.getElementById('land'),f=gv.getContext('2d'),hills=new Image();let GW,GH,bank,shards=[],opals=[],orbs=[];
+const GLASS=[['#0d5e6c','#1b8f97'],['#14808a','#2fbdb4'],['#22a79f','#6fe3cb'],['#4cc9b4','#a6f5dc'],['#7fdcc9','#dcfff2']];
+const bankY=x=>GH*(.915-.115*Math.min(1,Math.abs(x/GW-.52)*2)**1.7)+GH*.012*Math.sin(x*.011+1)+5*Math.sin(x*.037);
+function shard(g,x,y,l,w,b,k,a=1){const [d,e]=GLASS[k],tx=x+b,ty=y-l,sx=x-w*.8+b*.6,sy=y-l*.66,rx=x+w+b*.42,ry=y-l*.46,mx=x+w*.18;g.globalAlpha=a;
+  g.fillStyle=e;g.beginPath();g.moveTo(x-w,y);g.lineTo(sx,sy);g.lineTo(tx,ty);g.lineTo(mx,y);g.fill();g.fillStyle=d;g.beginPath();g.moveTo(mx,y);g.lineTo(tx,ty);g.lineTo(rx,ry);g.lineTo(x+w*.9,y);g.fill();
+  g.fillStyle='rgba(232,255,247,.34)';g.beginPath();g.moveTo(sx,sy);g.lineTo(tx,ty);g.lineTo(x+b*.35-w*.1,y-l*.42);g.fill();g.strokeStyle='rgba(236,255,250,.8)';g.lineWidth=Math.max(.5,w*.11);g.beginPath();g.moveTo(sx,sy);g.lineTo(tx,ty);g.lineTo(rx,ry);g.stroke();g.globalAlpha=1}
+// An opal tree: pearly trunk, curling branches and fans of translucent petals
+function opalTree(seed){
+  const w=520,h=440,q=dpr*1.25,e=mk(w*q,h*q),g=e.getContext('2d'),tips=[];g.scale(q,q);g.translate(260,428);g.lineCap='round';let id=seed*31;
+  const limb=(x,y,a,l,r,d)=>{const cu=(rnd(++id)-.5)*1.5,n=22,P=[[x,y]],kids=[];let X=x,Y=y,A=a;for(let i=0;i<n;i++){X+=Math.cos(A)*l/n;Y+=Math.sin(A)*l/n;P.push([X,Y]);A+=cu/n+(d?0:.10*Math.sin(i/n*5+seed));if(d<2&&i>n*.42&&i%(d?6:4)==0)kids.push([X,Y,A+(i%8<4?-1:1)*(.62+.5*rnd(++id)),l*(.46+.24*rnd(++id)),r*(1-.55*i/n)*.62,d+1])}
+    for(const k of kids)limb(...k);for(const [o,k,q] of[[0,2,'#4d4486'],[-.10,1.72,'#a99bd6'],[-.30,1.05,0],[-.52,.42,'rgba(255,255,255,.95)']])for(let i=0;i<n;i++){const R=r*(1-.55*i/n);g.strokeStyle=q||holo(i/n*.7+d*.21+seed*.13,1);g.lineWidth=Math.max(.5,R*k);g.beginPath();g.moveTo(P[i][0]+o*R,P[i][1]);g.lineTo(P[i+1][0]+o*R,P[i+1][1]);g.stroke()}
+    if(d)tips.push([X,Y,A,d]);else{tips.push([X,Y,A,1])}};
+  limb(0,0,-Math.PI/2+(seed%2?.08:-.08),205,9.5,0);
+  g.globalAlpha=1;tips.sort((a,b)=>b[1]-a[1]);
+  for(const [X,Y,A,d] of tips){const n=7+(rnd(++id)*4|0),R=(d>1?25:36)*(.8+.5*rnd(++id)),h0=rnd(++id);const s=g.createRadialGradient(X,Y,0,X,Y,R*1.5);s.addColorStop(0,holo(h0,.40));s.addColorStop(1,holo(h0,0));g.fillStyle=s;g.fillRect(X-R*1.5,Y-R*1.5,R*3,R*3);
+    for(let i=0;i<n;i++){const a=A+(i/(n-1)-.5)*4.4,L=R*(.8+.35*rnd(++id));g.save();g.translate(X,Y);g.rotate(a);const p=g.createLinearGradient(0,0,L,0);p.addColorStop(0,holo(h0+i*.05,.85));p.addColorStop(.45,holo(h0+.25+i*.05,.55));p.addColorStop(1,holo(h0+.5+i*.05,.80));g.fillStyle=p;g.beginPath();g.moveTo(0,0);g.bezierCurveTo(L*.35,-L*.34,L*.8,-L*.30,L,0);g.bezierCurveTo(L*.8,L*.30,L*.35,L*.34,0,0);g.fill();g.strokeStyle='rgba(255,255,255,.72)';g.lineWidth=.7;g.stroke();g.fillStyle='rgba(255,255,255,.42)';g.beginPath();g.ellipse(L*.62,-L*.10,L*.20,L*.045,-.12,0,7);g.fill();g.restore()}
+    for(let j=0;j<(d>1?1:2);j++){const l=16+30*rnd(++id),bx=X+(rnd(++id)-.5)*R;g.strokeStyle='rgba(240,236,255,.55)';g.lineWidth=.6;g.beginPath();g.moveTo(bx,Y);g.lineTo(bx,Y+l);g.stroke();for(let k=1;k<4;k++){const r=1+k*.55,by=Y+l*k/3,m=g.createRadialGradient(bx-r*.3,by-r*.4,0,bx,by,r);m.addColorStop(0,'#fff');m.addColorStop(1,holo(h0+k*.2,1));g.fillStyle=m;g.beginPath();g.arc(bx,by,r,0,7);g.fill()}}}
+  return e}
+const OPAL=[];
+function sizeLand(first){GW=gd.clientWidth;GH=gd.clientHeight;gv.width=Math.round(GW*dpr);gv.height=Math.round(GH*dpr);clearTimeout(rb);rb=setTimeout(()=>{buildLand();if(still)landscape(0)},first?350:120)}
+function buildLand(){
+  if(!OPAL.length)for(let i=0;i<4;i++)OPAL.push(opalTree(i+2));bank=mk(gv.width,gv.height);const g=bank.getContext('2d');g.scale(dpr,dpr);g.lineJoin='round';
+  g.beginPath();for(let x=-4;x<=GW+4;x+=4)g.lineTo(x,bankY(x));g.lineTo(GW+4,GH);g.lineTo(-4,GH);g.closePath();const q=g.createLinearGradient(0,GH*.8,0,GH);q.addColorStop(0,'#1c7f86');q.addColorStop(1,'#0b3547');g.fillStyle=q;g.fill();
+  const n=Math.min(1500,GW*.95+320|0);for(let i=0;i<n;i++){const v=(i/n)**.9,x=rnd(i+.3)*(GW+40)-20,y=bankY(x)+2+v*(GH-bankY(x))*1.02,l=(17+44*v)*(.35+1.15*rnd(i+6)**1.4)*(.75+.5*vn(x*.02,v*6)),k=Math.min(4,Math.max(0,(rnd(i+9)*3.6+1.4*vn(x*.012,3+v*3))|0));shard(g,x,y,l,(4+7*v)*(.55+.9*rnd(i+12)),(rnd(i+15)-.5)*l*1.05,k,.93)}
+  const m=Math.min(170,GW*.12+44|0);shards=Array.from({length:m},(_,i)=>{const x=(i+rnd(i+2))*GW/m,v=rnd(i+21);return{x,y:bankY(x)+3+v*GH*.05,l:(26+40*v)*(.5+1.0*rnd(i+22)),w:(5+8*rnd(i+23))*(.55+v*.6),b:(rnd(i+24)-.5)*.9,k:1+(rnd(i+25)*4|0),p:rnd(i+26)*6.3}}).sort((a,b)=>a.y-b.y);
+  const z=Math.min(1.25,GH/760);opals=(GW<700?[[.03,.92,0],[.94,.80,1],[.25,.42,2]]:[[.055,1.28,0],[.185,.74,1],[.285,.44,3],[.745,.50,2],[.835,.86,3],[.955,1.36,1]]).map(([u,k,e],i)=>({x:u*GW,y:bankY(u*GW)+7,k:k*z,e:OPAL[e],p:i*1.9})).sort((a,b)=>a.k-b.k);
+  orbs=Array.from({length:30},(_,i)=>[rnd(i+31)*GW,GH*(.66+.27*rnd(i+32)),rnd(i+33)*6.3])}
+hills.onload=()=>{if(still)landscape(0)};hills.src='assets/hills.webp';
+let T2=0;
+function landscape(dt){
+  T2+=dt;const t=T2+9,wd=.7+.35*Math.sin(t*.21)+.22*Math.sin(t*.63+1.7)+.1*Math.sin(t*1.9);f.setTransform(dpr,0,0,dpr,0,0);f.clearRect(0,0,GW,GH);
+  for(let i=0;i<120;i++){const b=rnd(i+40),y=rnd(i+300)*GH*.30;f.globalAlpha=(.25+.7*b)*Math.min(1,y/(GH*.12))*(.62+.38*Math.sin(t*(1.2+2*b)+i*7));f.fillStyle='#fff6f2';f.beginPath();f.arc(rnd(i+700)*GW,y,.5+1.3*b**5+.3*b,0,7);f.fill()}
+  const sc=Math.max(GW/2400,GH*.80/1000),hx=GW/2-1200*sc,hy=GH*.955-1000*sc,u=Math.min(760,300+GW*.3);
+  [[.12,-.02,.75,0],[.62,.02,1.25,1],[.94,-.04,.8,2],[.36,-.06,.62,3]].forEach(([x,y,z,k])=>{const e=SPR[k];if(!e)return;const w=u*z*1.2;f.globalAlpha=.92;f.drawImage(e.img,((x+t*.0022*z+.35)%1.7-.35)*GW-w/2,hy+sc*150+y*GH-w*.30,w,w*.5)});f.globalAlpha=1;
+  if(hills.complete&&hills.naturalWidth)f.drawImage(hills,hx,hy,2400*sc,1000*sc);if(!bank)return;
+  for(let i=0;i<4;i++){const X=((i*.31+t*.005*(1+i%2))%1.4-.2)*GW;f.save();f.translate(X,GH*(.60+.075*(i%3)));f.scale(1,.10);glow(0,0,GW*.22+120,'255,220,236',.20,f);f.restore()}
+  for(const o of opals){const sw=wd*2.4+Math.sin(t*1.3+o.p)*wd*2.6;f.save();f.fillStyle='rgba(8,38,56,.34)';f.beginPath();f.ellipse(o.x+10*o.k,o.y+1,46*o.k,5*o.k,0,0,7);f.fill();f.globalCompositeOperation='lighter';glow(o.x,o.y-230*o.k,190*o.k,'214,190,255',.20+.05*Math.sin(t*.8+o.p),f);f.globalCompositeOperation='source-over';f.transform(1,0,-sw*.010,1,sw*.010*o.y,0);f.drawImage(o.e,o.x-260*o.k,o.y-428*o.k,520*o.k,440*o.k);f.restore()}
+  f.drawImage(bank,0,0,GW,GH);f.lineJoin='round';
+  for(const s of shards){const a=s.b*s.l+s.l*(.03+.05*wd+.035*wd*Math.sin(t*2.1+s.p*.3+s.x*.011));shard(f,s.x,s.y,s.l,s.w,a,s.k,.86);const z=Math.max(0,Math.sin(t*1.1+s.p*5+s.x*.02))**26;if(z>.03){const X=s.x+a,Y=s.y-s.l,r=9*z;f.globalCompositeOperation='lighter';glow(X,Y,r*1.6,'200,255,238',.8*z,f);f.strokeStyle=`rgba(255,255,255,${z})`;f.lineWidth=1;f.beginPath();f.moveTo(X-r,Y);f.lineTo(X+r,Y);f.moveTo(X,Y-r);f.lineTo(X,Y+r);f.stroke();f.globalCompositeOperation='source-over'}}
+  f.globalCompositeOperation='lighter';for(const [X,Y,p] of orbs){const a=.25+.75*Math.max(0,Math.sin(t*.9+p*3))**2,x=X+Math.sin(t*.35+p)*46,y=Y+Math.sin(t*.55+p*2)*20;glow(x,y,15,'255,226,130',.85*a,f);f.fillStyle=`rgba(255,250,210,${a})`;f.beginPath();f.arc(x,y,1.8,0,7);f.fill()}f.globalCompositeOperation='source-over'}
+[11,53,97,151].forEach((s,i)=>setTimeout(()=>{SPR[i]={img:cloud(s),a:0};if(still)scene(0)},60+i*90));
+let drag=null,seen=true,seen2=false,on=true,last=0;
+function tick(t){const d=Math.min(.03,(t-last)/1000);last=t;if(seen2&&!still)landscape(d);if(seen)stickers(d);on=seen||seen2;if(on)requestAnimationFrame(tick)}
+function stickers(d){
   st.forEach(s=>{if(s===drag)return;s.x+=s.vx*d;s.y+=s.vy*d;s.r+=s.w*d;const k=Math.exp(-2.2*d);s.vx*=k;s.vy*=k;s.w*=k;
     if(s.x<0||s.x>W-S){s.vx*=-.7;s.w*=-.7}if(s.y<0||s.y>H-S){s.vy*=-.7;s.w*=-.7}});
-  put();if(!still)stars(t);if(seen)requestAnimationFrame(tick)}
+  put();if(!still)scene(d)}
 st.forEach(s=>{let px,py,pt,moved=0;
   s.e.addEventListener('pointerdown',e=>{if(e.button)return;drag=s;px=e.clientX;py=e.clientY;pt=e.timeStamp;moved=0;s.vx=s.vy=s.w=0;s.e.setPointerCapture(e.pointerId);s.e.classList.add('drag')});
   s.e.addEventListener('pointermove',e=>{if(drag!==s)return;const dx=e.clientX-px,dy=e.clientY-py,dt=Math.max(8,e.timeStamp-pt)/1000;s.x+=dx;s.y+=dy;moved+=Math.hypot(dx,dy);if(!still){s.vx=.6*s.vx+.4*dx/dt;s.vy=.6*s.vy+.4*dy/dt;s.w=s.vx*.12}px=e.clientX;py=e.clientY;pt=e.timeStamp});
@@ -138,7 +257,7 @@ st.forEach(s=>{let px,py,pt,moved=0;
   s.e.addEventListener('pointerup',up);s.e.addEventListener('pointercancel',up);
   s.e.addEventListener('click',e=>{if(e.detail&&moved>6)e.preventDefault()})});
 size(true);addEventListener('resize',()=>size(false));
-new IntersectionObserver(([e])=>{const go=e.isIntersecting&&!seen;seen=e.isIntersecting;if(go)requestAnimationFrame(tick)}).observe(sky);requestAnimationFrame(tick);
+const wake=()=>{if(!on&&(seen||seen2)){on=true;requestAnimationFrame(tick)}};new IntersectionObserver(([e])=>{seen=e.isIntersecting;wake()}).observe(sky);new IntersectionObserver(([e])=>{seen2=e.isIntersecting;wake()}).observe(gd);requestAnimationFrame(tick);
 const vids=[...document.querySelectorAll('video')];
 vids.forEach(v=>{const bs=[...v.closest('section').querySelectorAll('.beats button')];
   v.addEventListener('play',()=>vids.forEach(o=>o!==v&&o.pause()));

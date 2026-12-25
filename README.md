@@ -1,20 +1,23 @@
 # Pocket worlds
 
-**Seven nine-second sci-fi shorts about tiny heroes in very big places.**
+**Ten nine-second sci-fi shorts about tiny heroes in very big places.**
 
 Every frame is drawn in code and every sound is synthesized. There are no samples, stock clips or camera footage.
 
-![Posters for the seven shorts](assets/og.jpg)
+![Posters for the ten shorts](assets/og.jpg)
 
 | Short | Story | Look |
 |---|---|---|
-| [Long drop](videos/1-long-drop.mp4) | A small courier steps off a ledge at the top of a city built inside a well. The seedling in the pot has one job: reach the dark at the bottom. | Cut paper |
-| [Answer](videos/2-answer.mp4) | A lonely buoy sends three notes across an empty sea. The water goes completely still. Then it replies. | Engraved lines |
-| [Halfway](videos/3-halfway.mp4) | A drill sets off for the center of a planet. At the very middle, something is already tapping from the other side. | Dithered pixels |
+| [Long drop](videos/1-long-drop.mp4) | A small courier steps off a ledge at the top of a city built inside a well. The seedling in the pot has one job: reach the dark at the bottom. | Matte grain |
+| [Answer](videos/2-answer.mp4) | A lonely bottle sends three notes across an empty sea. The water goes completely still. Then it replies. | Glass and swirling oil |
+| [Halfway](videos/3-halfway.mp4) | A drill sets off for the center of a planet. At the very middle, something is already tapping from the other side. | Polished gemstone |
 | [Fair trade](videos/4-fair-trade.mp4) | One striped pebble, five quiet shopkeepers and a moon that isn’t as good as it looks. Some things are worth trading back for. | Gold leaf and mosaic |
-| [Night shift](videos/5-night-shift.mp4) | It has rained over the city for as long as anyone remembers. A window washer starts on the glass and finds out why. | Text characters |
+| [Night shift](videos/5-night-shift.mp4) | It has rained over the city for as long as anyone remembers. A window washer starts on the glass and finds out why. | Isometric murals |
 | [Loose thread](videos/6-loose-thread.mp4) | A rocket snags its fin on a striped planet and pulls. Row by row the planet comes undone, and someone inside is suddenly very cold. | Knitted wool |
-| [Night light](videos/7-night-light.mp4) | A lamp keeper hops across a dark window, lighting one pane at a time. One round pane won’t light. It might just be asleep. | Stained glass |
+| [Night light](videos/7-night-light.mp4) | A lamp keeper hops across a dark window, lighting one pane at a time. One round pane won’t light. It might just be asleep. | Sunlit stained glass |
+| [Downhill](videos/8-downhill.mp4) | A paper traveler wants the lowest point in the land. The first dip feels like the end of the road, but it’s only a dip. | Layered paper |
+| [Neural love](videos/9-neural-love.mp4) | One mind keeps sending sparks to another. Two fall short. The third one gets an answer. | Glowing thread |
+| [Big softie](videos/10-big-softie.mp4) | A small girl climbs a very large cat with a flower to deliver. The cat never wakes up, but it does say thank you. | Fur and soft pastels |
 
 ## See the page
 
@@ -34,8 +37,9 @@ You need Node 20.11 or later and ffmpeg with libx264.
 cd studio
 npm install
 npm run render 3-halfway   # one short
-npm run all                # all seven
+npm run all                # all ten
 npm run images             # posters, stickers and the social card
+npm run hills              # the painted hills behind the page footer
 ```
 
 Videos are written to `videos/`: 1080x1920, 30 fps, H.264 and AAC, normalized to about -14 LUFS.
@@ -62,7 +66,8 @@ Run it from the top folder of the repo. Vibium is only used for testing; the vid
 | `studio/lib.js` | Easing, seeded randomness, drawing helpers and `seek(t)` |
 | `studio/audio.mjs` | Synthesizes each soundtrack |
 | `studio/render.mjs` | Draws each frame, pipes it to ffmpeg and adds the sound |
-| `studio/images.mjs` | Makes the images in `assets/` |
+| `studio/images.mjs` | Makes the posters, stickers and social card in `assets/` |
+| `studio/hills.mjs` | Sculpts, lights and paints the hills in the page footer |
 | `test/page.mjs` | Tests the landing page with Vibium |
 
 Each scene starts with a `WARP` list that maps video time to story time. Edit it to retime a scene; the soundtrack follows.
