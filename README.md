@@ -1,10 +1,10 @@
 # Pocket worlds
 
-**Five nine-second sci-fi shorts about tiny heroes in very big places.**
+**Seven nine-second sci-fi shorts about tiny heroes in very big places.**
 
 Every frame is drawn in code and every sound is synthesized. There are no samples, stock clips or camera footage.
 
-![Posters for the five shorts](assets/og.jpg)
+![Posters for the seven shorts](assets/og.jpg)
 
 | Short | Story | Look |
 |---|---|---|
@@ -13,6 +13,8 @@ Every frame is drawn in code and every sound is synthesized. There are no sample
 | [Halfway](videos/3-halfway.mp4) | A drill sets off for the center of a planet. At the very middle, something is already tapping from the other side. | Dithered pixels |
 | [Fair trade](videos/4-fair-trade.mp4) | One striped pebble, four strange shopkeepers and a moon that isn’t as good as it looks. Some things are worth trading back for. | Flat shapes |
 | [Night shift](videos/5-night-shift.mp4) | It has rained over the city for as long as anyone remembers. A window washer starts on the glass and finds out why. | Text characters |
+| [Loose thread](videos/6-loose-thread.mp4) | A rocket snags its fin on a striped planet and pulls. Row by row the planet comes undone, and someone inside is suddenly very cold. | Knitted wool |
+| [Night light](videos/7-night-light.mp4) | A lamp keeper hops across a dark window, lighting one pane at a time. One round pane won’t light. It might just be asleep. | Stained glass |
 
 ## See the page
 
@@ -32,13 +34,25 @@ You need Node 20.11 or later and ffmpeg with libx264.
 cd studio
 npm install
 npm run render 3-halfway   # one short
-npm run all                # all five
+npm run all                # all seven
 npm run images             # posters, stickers and the social card
 ```
 
 Videos are written to `videos/`: 1080x1920, 30 fps, H.264 and AAC, normalized to about -14 LUFS.
 
 To preview a scene live without sound, open its page with `#play` on the end, such as `studio/3-halfway.html#play`.
+
+## Test the page
+
+The page test is driven by [Vibium](https://vibium.com), the open-source browser automation tool. It checks the images and videos, throws and taps the stickers, presses every jump button, and checks the phone layout and the text contrast in light and dark mode.
+
+```sh
+npm install -g vibium
+npm test                       # tests the local index.html
+npm test -- https://your-url/  # tests a deployed copy
+```
+
+Run it from the top folder of the repo. Vibium is only used for testing; the videos are rendered without a browser.
 
 ## How it works
 
@@ -49,6 +63,7 @@ To preview a scene live without sound, open its page with `#play` on the end, su
 | `studio/audio.mjs` | Synthesizes each soundtrack |
 | `studio/render.mjs` | Draws each frame, pipes it to ffmpeg and adds the sound |
 | `studio/images.mjs` | Makes the images in `assets/` |
+| `test/page.mjs` | Tests the landing page with Vibium |
 
 Each scene starts with a `WARP` list that maps video time to story time. Edit it to retime a scene; the soundtrack follows.
 

@@ -27,8 +27,21 @@ const S={
   for(let i=0;i<7;i++)hat(7.12+i*.07,.3);kick(7.65,.8);noise(7.65,.15,.6,.6);[72,76,79,84,88].forEach((m,i)=>pluck(7.7+i*.07,m,.22,.5));[60,64,67,72,76].forEach(m=>pluck(8.05,m,.2,.9));kick(8.05,.6)},
 '5-night-shift'(){noise(0,7.1,.22,.5,()=>1);pad(0,3.5,[37,49,52,56],.06);pad(3.5,3.6,[33,45,52,59],.06);[.4,1,1.35,2,3,3.35,4,5,5.35,6].forEach((t,i)=>pluck(t,[68,64,61,56,68,71,64,61,59,56][i],.14,1.2,i%2?.5:-.5));
   sweep(.8,.9,300,120,.1);kick(1.7,.6);[2.5,3.5,4.5,5.5].forEach((t,i)=>{noise(t,.6,.7,p=>.1+p*.4,p=>Math.sin(Math.PI*p),i%2?-.3:.3);sweep(t+.1,.45,700+i*120,1300+i*160,.09);kick(t,.6)});
-  kick(7,1);noise(7,.8,.6,.3);pad(7,2,[49,56,61,65,68],.08);[73,77,80,85].forEach((m,i)=>pluck(7.1+i*.12,m,.2,1.2));for(let i=0;i<6;i++)sweep(7.7+i*.17,.1,2400+i*90,3300,.05)}};
+  kick(7,1);noise(7,.8,.6,.3);pad(7,2,[49,56,61,65,68],.08);[73,77,80,85].forEach((m,i)=>pluck(7.1+i*.12,m,.2,1.2));for(let i=0;i<6;i++)sweep(7.7+i*.17,.1,2400+i*90,3300,.05)},
+'6-loose-thread'(){sweep(0,.6,300,700,.12);pluck(.6,84,.3,.3);kick(.6,.5);
+  for(let i=0;i<28;i++){const t=.75+i*.12;pluck(t,[60,64,67,71,72,71,67,64][i%8]+(i>13?5:0),.15,.25,i%2?.4:-.4);noise(t,.05,.16,.6);if(i%4==0){pluck(t,[41,45,46,48][(i/4)%4],.3,.4);kick(t,.35)}}
+  sweep(4,.3,900,250,.14);[76,75].forEach((m,i)=>pluck(4.45+i*.22,m,.2,.4));for(let i=0;i<6;i++)hat(4.5+i*.09,.14);
+  for(let i=0;i<14;i++){const t=5.1+i*.13;pluck(t,55+[0,4,7,9,12,14,16,19,21,24,26,28,31,33][i],.18,.35,i%2?.3:-.3);hat(t+.065,.16);if(i%2==0)pluck(t,[36,43][i/2%2]+5,.28,.3)}
+  kick(6.95,.7);pluck(6.95,91,.25,.5);pad(7.1,1.9,[53,60,64,69],.06);for(let i=0;i<11;i++)pluck(7.3+i*.035,72+[0,4,7,12,4,7,12,16,7,12,16][i],.1,.6);[65,72,76,81].forEach(m=>pluck(7.75,m,.17,1.1))},
+'7-night-light'(){pad(0,4.3,[38,45,50],.05);noise(0,4.3,.1,.02,()=>1);
+  [.35,.85,1.35,1.85,2.35,2.85].forEach((t,i)=>{const m=[74,77,81,79,82,86][i];pluck(t+.14,m,.3,1.4,.4-i*.15);pluck(t+.14,m+12,.1,.9);noise(t+.12,.06,.3,.3)});
+  [3.45,3.8].forEach(t=>{kick(t,.8);pluck(t,38,.4,.5)});noise(4.35,1.3,.7,p=>.01+p*.2,p=>p*p);sweep(4.35,1.3,70,280,.22);
+  for(let i=0;i<16;i++)pluck(4.45+i*.075,62+[0,3,7,10,12,15,19,22,24,22,19,24,27,31,34,36][i],.09,.8,i%2?.5:-.5);
+  kick(5.7,1);pad(5.6,3.4,[38,50,57,62,65,69],.07);sweep(6,1,95,150,.45);sweep(6.05,.9,190,285,.16);pluck(6.95,86,.2,.4);
+  for(let i=0;i<10;i++)pluck(7.2+i*.045,74+[0,3,7,12,7,3,7,12,15,19][i],.12,.7);[62,69,74,77,81].forEach(m=>pluck(7.75,m,.16,1.2))}
+};
 S[name]();
 let pk=0;for(let i=0;i<L.length;i++)pk=Math.max(pk,Math.abs(L[i]),Math.abs(R[i]));
+if(name=='6-loose-thread'){for(const c of[L,R])for(let i=0;i<c.length;i++)c[i]=Math.tanh(2.2*c[i]/pk)/Math.tanh(2.2)*pk}
 const b=Buffer.alloc(44+L.length*4);b.write('RIFF',0);b.writeUInt32LE(36+L.length*4,4);b.write('WAVEfmt ',8);b.writeUInt32LE(16,16);b.writeUInt16LE(1,20);b.writeUInt16LE(2,22);b.writeUInt32LE(SR,24);b.writeUInt32LE(SR*4,28);b.writeUInt16LE(4,32);b.writeUInt16LE(16,34);b.write('data',36);b.writeUInt32LE(L.length*4,40);
 for(let i=0;i<L.length;i++){b.writeInt16LE(L[i]/pk*29000|0,44+i*4);b.writeInt16LE(R[i]/pk*29000|0,46+i*4)}fs.writeFileSync(out,b);

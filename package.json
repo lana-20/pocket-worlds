@@ -1,0 +1,8 @@
+{
+  "name": "pocket-worlds",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test/page.mjs"
+  }
+}

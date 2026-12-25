@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "render": "node render.mjs",
-    "all": "for s in 1-long-drop 2-answer 3-halfway 4-fair-trade 5-night-shift; do node render.mjs $s || exit 1; done",
+    "all": "for s in 1-long-drop 2-answer 3-halfway 4-fair-trade 5-night-shift 6-loose-thread 7-night-light; do node render.mjs $s || exit 1; done",
     "images": "node images.mjs"
   },
   "dependencies": {

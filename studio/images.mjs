@@ -1,6 +1,6 @@
 import fs from 'fs';import path from 'path';import {createCanvas} from '@napi-rs/canvas';
 const dir=import.meta.dirname,A=path.join(dir,'../assets');
-const S=[['1-long-drop',8.7,3,[150,560,620]],['2-answer',6.7,.5,[190,560,700]],['3-halfway',5.5,1,[190,250,700]],['4-fair-trade',8.6,6,[10,600,800]],['5-night-shift',8.6,.75,[535,560,520]]];
+const S=[['1-long-drop',8.7,3,[150,560,620]],['2-answer',6.7,.5,[190,560,700]],['3-halfway',5.5,1,[190,250,700]],['4-fair-trade',8.6,6,[10,600,800]],['5-night-shift',8.6,.75,[535,560,520]],['6-loose-thread',8.6,8.6,[220,720,660]],['7-night-light',8.7,2.75,[400,470,500]]];
 const load=n=>{const src=['lib.js',`scenes/${n}.js`].map(f=>fs.readFileSync(path.join(dir,f),'utf8')).join('\n'),document={getElementById:()=>createCanvas(1,1),createElement:()=>createCanvas(1,1)};return new Function('document','window',src+'\nreturn{cv,seek:window.seek}')(document,{})};
 const posters=[];
 for(const [n,tp,ts,[X,Y,s]] of S){
@@ -11,6 +11,6 @@ for(const [n,tp,ts,[X,Y,s]] of S){
 const o=createCanvas(1200,630),c=o.getContext('2d'),g=c.createLinearGradient(0,0,0,630);
 ['#1b2450','#4a4a8c','#c9788a','#f2963a'].forEach((k,i)=>g.addColorStop(i/3,k));c.fillStyle=g;c.fillRect(0,0,1200,630);
 c.fillStyle='#fffaf2';for(let i=0;i<60;i++){const h=k=>{const v=Math.sin(i*k)*43758.5453;return v-Math.floor(v)};c.fillRect(h(127.1)*1200,h(311.7)*240,2+i%2,2+i%2)};
-c.textAlign='center';c.font='bold 92px "Avenir Next",sans-serif';c.fillText('Pocket worlds',600,120);c.font='600 32px "Avenir Next",sans-serif';c.fillText('Five nine-second sci-fi shorts, drawn in code',600,174);
-posters.forEach((p,i)=>{c.save();c.translate(160+i*220,430);c.rotate([-.06,.04,-.02,.05,-.04][i]);c.shadowColor='rgba(20,30,60,.4)';c.shadowBlur=24;c.shadowOffsetY=12;c.fillStyle='#fff';c.beginPath();c.roundRect(-101,-177,202,354,24);c.fill();c.shadowColor='transparent';c.beginPath();c.roundRect(-93,-169,186,338,17);c.clip();c.drawImage(p,-95,-169,190,338);c.restore()});
+c.textAlign='center';c.font='bold 92px "Avenir Next",sans-serif';c.fillText('Pocket worlds',600,120);c.font='600 32px "Avenir Next",sans-serif';c.fillText('Seven nine-second sci-fi shorts, drawn in code',600,174);
+posters.forEach((p,i)=>{c.save();c.translate(102+i*166,425+(i%2?-14:14));c.rotate([-.06,.04,-.02,.05,-.04,.03,-.05][i]);c.scale(.79,.79);c.shadowColor='rgba(20,30,60,.4)';c.shadowBlur=24;c.shadowOffsetY=12;c.fillStyle='#fff';c.beginPath();c.roundRect(-101,-177,202,354,24);c.fill();c.shadowColor='transparent';c.beginPath();c.roundRect(-93,-169,186,338,17);c.clip();c.drawImage(p,-95,-169,190,338);c.restore()});
 fs.writeFileSync(`${A}/og.jpg`,o.toBuffer('image/jpeg',88));
