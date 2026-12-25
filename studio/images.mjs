@@ -1,6 +1,6 @@
 import fs from 'fs';import path from 'path';import {createCanvas} from '@napi-rs/canvas';
 const dir=import.meta.dirname,A=path.join(dir,'../assets');
-const S=[['1-long-drop',8.7,3,[150,560,620]],['2-answer',6.7,.5,[190,560,700]],['3-halfway',5.5,1,[190,250,700]],['4-fair-trade',8.6,6,[10,600,800]],['5-night-shift',8.6,.75,[535,560,520]],['6-loose-thread',8.6,8.6,[220,720,660]],['7-night-light',8.7,2.75,[400,470,500]]];
+const S=[['1-long-drop',8.7,3,[150,560,620]],['2-answer',6.7,.5,[190,560,700]],['3-halfway',5.5,1,[190,250,700]],['4-fair-trade',8.6,3.3,[90,900,440]],['5-night-shift',8.6,.75,[535,560,520]],['6-loose-thread',8.6,8.6,[220,720,660]],['7-night-light',8.7,2.75,[400,470,500]]];
 const load=n=>{const src=['lib.js',`scenes/${n}.js`].map(f=>fs.readFileSync(path.join(dir,f),'utf8')).join('\n'),document={getElementById:()=>createCanvas(1,1),createElement:()=>createCanvas(1,1)};return new Function('document','window',src+'\nreturn{cv,seek:window.seek}')(document,{})};
 const posters=[];
 for(const [n,tp,ts,[X,Y,s]] of S){
