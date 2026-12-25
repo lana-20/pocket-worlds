@@ -4,7 +4,9 @@
 
 Every frame is drawn in code and every sound is synthesized. There are no samples, stock clips or camera footage.
 
-![Posters for the ten shorts](assets/og.jpg)
+**[Watch them on the live page](https://lana-20.github.io/pocket-worlds/)**, also at [daisyladybug.com/pocket-worlds](https://www.daisyladybug.com/pocket-worlds/).
+
+[![Posters for the ten shorts](assets/og.jpg)](https://lana-20.github.io/pocket-worlds/)
 
 | Short | Story | Look |
 |---|---|---|
