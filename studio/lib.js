@@ -1,0 +1,17 @@
+const W=1080,H=1920,cv=document.getElementById('c');cv.width=W;cv.height=H;
+const x=cv.getContext('2d',{willReadFrequently:true}),TAU=Math.PI*2;
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),lerp=(a,b,p)=>a+(b-a)*p;
+const lin=p=>p,inQ=p=>p*p,outQ=p=>1-(1-p)**2,outC=p=>1-(1-p)**3,smooth=p=>p*p*(3-2*p);
+const back=p=>1+2.7*(p-1)**3+1.7*(p-1)**2;
+const pr=(t,a,b,e=smooth)=>e(clamp((t-a)/(b-a)));
+const hash=(a,b=0)=>{const s=Math.sin(a*127.1+b*311.7+17.3)*43758.5453;return s-Math.floor(s)};
+const kf=(t,k)=>{if(t<=k[0][0])return k[0][1];for(let i=1;i<k.length;i++)if(t<k[i][0])return lerp(k[i-1][1],k[i][1],(k[i][2]||smooth)((t-k[i-1][0])/(k[i][0]-k[i-1][0])));return k.at(-1)[1]};
+const hex=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));
+const mix=(a,b,p)=>{a=hex(a);b=hex(b);return '#'+a.map((v,i)=>Math.round(lerp(v,b[i],p)).toString(16).padStart(2,'0')).join('')};
+const disc=(c,X,Y,r,col)=>{c.fillStyle=col;c.beginPath();c.arc(X,Y,Math.max(0,r),0,TAU);c.fill()};
+const poly=(c,pts,col)=>{c.fillStyle=col;c.beginPath();pts.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();c.fill()};
+const rr=(c,X,Y,w,h,r,col)=>{c.fillStyle=col;c.beginPath();c.roundRect(X,Y,w,h,r);c.fill()};
+const small=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c.getContext('2d',{willReadFrequently:true})};
+const title=(s,Y,size,col,font)=>{x.fillStyle=col;x.font=`${size}px ${font}`;x.textAlign='center';x.textBaseline='middle';x.fillText(s,W/2,Y)};
+const shot=(cx,cy,z)=>{x.translate(W/2,H/2);x.scale(z,z);x.translate(-cx,-cy)};
+window.seek=t=>{x.reset();draw(kf(t,WARP.map(([a,b])=>[a,b,lin])))};
